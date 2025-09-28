@@ -7,7 +7,7 @@ import { ChevronDown, Github, Linkedin, Mail, Code, Sparkles } from "lucide-reac
 export default function HomePage() {
   const [typedText, setTypedText] = useState("");
   const [currentIndex, setCurrentIndex] = useState(0);
-  const fullText = "Frontend Developer";
+  const fullText = "Flutter Developer";
 
   useEffect(() => {
     if (currentIndex < fullText.length) {
@@ -45,7 +45,7 @@ export default function HomePage() {
 
           <h1 className="text-5xl md:text-7xl font-bold mb-6 glow-text">
             {`Hi, I'm`}{" "}
-            <span className=" bg-clip-text">Mehul Sharma</span>
+            <span className=" bg-clip-text">Paras Guleria</span>
           </h1>
 
           <div className="text-2xl md:text-4xl mb-8 h-12 flex items-center justify-center">
@@ -56,19 +56,19 @@ export default function HomePage() {
           </div>
 
           <p className="text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed">
-            Crafting beautiful, responsive, and performant web experiences with
-            <span className="text-purple-400"> 2+ years</span> of expertise in modern frontend technologies
+            Building beautiful, responsive, and high-performance mobile applications with Flutter and Firebase, leveraging
+            <span className="text-purple-400"> 1+ years</span> of hands-on experience in cross-platform development.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-16">
             <Link
-              href="/projects"
-              className="px-8 py-4 gradient-purple rounded-full font-semibold text-white hover:scale-105 transform transition-all duration-300 glow-purple flex items-center gap-2"
-            >
-              <Sparkles className="w-5 h-5" />
-              View My Work
-            </Link>
-            <Link
+            //   href="/projects"
+            //   className="px-8 py-4 gradient-purple rounded-full font-semibold text-white hover:scale-105 transform transition-all duration-300 glow-purple flex items-center gap-2"
+            // >
+            //   {/* <Sparkles className="w-5 h-5" />
+            //   View My Work */}
+            // </Link>
+            // <Link
               href="/contact"
               className="px-8 py-4 glass-morphism rounded-full font-semibold text-white hover:scale-105 transform transition-all duration-300 hover:glow-purple flex items-center gap-2"
             >
@@ -80,9 +80,9 @@ export default function HomePage() {
           {/* Social Links */}
           <div className="flex justify-center space-x-8 mb-16">
             {[
-              { icon: Github, href: "#", label: "GitHub" },
-              { icon: Linkedin, href: "#", label: "LinkedIn" },
-              { icon: Mail, href: "#", label: "Email" },
+              { icon: Github, href: "https://github.com/parasdws07", label: "GitHub" },
+              { icon: Linkedin, href:"https://linkedin.com/in/paras-guleria-546378259", label: "LinkedIn" },
+              { icon: Mail, href: "https://mail.google.com/mail/?view=cm&fs=1&to=parasdws07@gmail.com", label: "Email" },
             ].map((social, index) => (
               <a
                 key={index}
@@ -111,12 +111,12 @@ export default function HomePage() {
 
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">
             {[
-              { name: "React", level: "Expert" },
-              { name: "Next.js", level: "Advanced" },
-              { name: "TypeScript", level: "Advanced" },
-              { name: "Tailwind", level: "Expert" },
-              { name: "JavaScript", level: "Expert" },
-              { name: "CSS3", level: "Expert" },
+              { name: "Flutter", level: "Expert" },
+              { name: "Dart", level: "Advanced" },
+              { name: "Firebase", level: "Advanced" },
+              { name: "REST API", level: "Expert" },
+              { name: "State Management", level: "Expert" },
+              { name: "Git & GitHub", level: "Expert" },
             ].map((skill, index) => (
               <div
                 key={index}

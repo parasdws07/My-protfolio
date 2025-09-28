@@ -7,12 +7,17 @@ export async function POST(req) {
   try {
     const { name, email, subject, message } = await req.json();
 
-    // Send email via Resend
+    // Send email via Resend with actual user message
     const data = await resend.emails.send({
-      from: "Portfolio Contact <onboarding@resend.dev>", // must be verified domain or "onboarding@resend.dev"
-      to: "mehul21dws@gmail.com", // your email
-      subject: subject || "New Contact Form Submission",
-      text: `Name: ${name}\nEmail: ${email}\n\n${message}`,
+      from: 'Portfolio Contact <onboarding@resend.dev>', // verified sender
+      to: 'parasdws07@gmail.com',
+      subject: subject || 'New Contact Form Submission',
+      html: `
+        <h2>New Contact Form Submission</h2>
+        <p><strong>Name:</strong> ${name}</p>
+        <p><strong>Email:</strong> ${email}</p>
+        <p><strong>Message:</strong><br/> ${message}</p>
+      `
     });
 
     return Response.json({ success: true, data });

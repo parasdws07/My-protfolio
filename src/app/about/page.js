@@ -4,30 +4,47 @@ import React,{ useState, useEffect } from "react";
 import { Code2, Palette, Database, Smartphone, Zap, Trophy } from "lucide-react";
 
 const skills = [
-  { name: "JavaScript ES6+", level: 95, category: "frontend", icon: Code2 },
-  { name: "React.js", level: 92, category: "frontend", icon: Code2 },
-  { name: "Next.js", level: 88, category: "frontend", icon: Code2 },
-  { name: "TypeScript", level: 85, category: "frontend", icon: Code2 },
-  { name: "CSS3/SCSS", level: 95, category: "design", icon: Palette },
-  { name: "Tailwind CSS", level: 92, category: "design", icon: Palette },
-  { name: "Responsive Design", level: 95, category: "design", icon: Smartphone },
-  { name: "Node.js", level: 75, category: "backend", icon: Database },
-  { name: "MongoDB", level: 70, category: "backend", icon: Database },
-  { name: "Git/GitHub", level: 90, category: "tools", icon: Zap },
+  { name: "Dart", level: 95, category: "mobile", icon: Code2 },
+  { name: "Flutter", level: 92, category: "mobile", icon: Code2 },
+  { name: "Firebase (Auth, Firestore, RTDB)", level: 90, category: "backend", icon: Database },
+  { name: "REST API Integration", level: 88, category: "backend", icon: Database },
+  { name: "State Management (Bloc / GetX / Provider)", level: 85, category: "mobile", icon: Code2 },
+  { name: "UI/UX & Responsive Design", level: 93, category: "design", icon: Smartphone },
+  { name: "Animations & Custom Widgets", level: 85, category: "design", icon: Palette },
+  { name: "Git / GitHub / CI-CD", level: 90, category: "tools", icon: Zap },
+  { name: "Cloud Functions", level: 75, category: "backend", icon: Database },
+  { name: "Agile & Team Collaboration", level: 80, category: "tools", icon: Zap },
+];
+
+const education = [
+  {
+    degree: "Master of Computer Applications (MCA)",
+    institution: "Sardar Patel University, Mandi (H.P.)",
+    period: "2022 – 2024",
+    description:
+      "Focused on mobile and cross-platform development. Built multiple Flutter apps as academic projects, strengthening skills in Dart, Firebase, and UI/UX design."
+  },
+  {
+    degree: "Bachelor of Computer Applications (BCA)",
+    institution: "Himachal Pradesh University",
+    period: "2018 – 2021",
+    description:
+      "Studied core computer science concepts, data structures, and full-stack development basics while actively contributing to college tech events."
+  }
 ];
 
 const experiences = [
   {
-    title: "Frontend Developer",
+    title: "Flutter Developer",
     company: "Denovo Workspace",
-    period: "2023 - Present",
+    period: "2024 - Present",
     description:
-      "Built 5+ high-performance React and Next.js applications, improving user retention by 20% through intuitive UI/UX. Integrated REST APIs and Firebase for real-time data, reducing latency by 15%. Led SEO and performance optimization, boosting Lighthouse scores by 25% and organic traffic by 10%. Mentored 2 junior developers, establishing a reusable component library that cut development time by 12%. Partnered with design and backend teams to deliver accessible, responsive features on Vercel and AWS. ",
-    technologies: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+      "Built 5+ high-performance Flutter applications for Android and iOS, increasing user retention by 20% with sleek, intuitive UI/UX. Integrated Firebase Realtime Database, Firestore, and REST APIs for real-time data sync, cutting latency by 15%. Optimized app performance and accessibility, boosting app-store ratings and reducing load times by 25%. Mentored 2 junior developers and established a reusable widget/component library that cut development time by 12%. Collaborated with design and backend teams to deliver responsive. ",
+    technologies: ["Flutter", "Dart", "Firebase", "REST APIs", "Git"],
   },
   {
-    title: "React/Next JS Intern",
-    company: "ThinkNext Technologies",
+    title: "Front-end developer/Cbitss Intern",
+    company: "Cbitss",
     period: "2021 - 2022",
     description:
       " Developed 5 web applications using React.js, increasing user engagement by 15%. Optimized code through reviews, reducing bugs by 10% and improving scalability by 18%.",
@@ -51,7 +68,7 @@ export default function About() {
     return () => clearTimeout(timer);
   }, []);
 
-  const categories = ["all", "frontend", "design", "backend", "tools"];
+  const categories = ["all","design", "backend", "tools"];
   const filteredSkills =
     activeCategory === "all"
       ? skills
@@ -71,7 +88,7 @@ export default function About() {
             </span>
           </h1>
           <p className="text-xl md:text-2xl text-gray-300 leading-relaxed max-w-3xl mx-auto">
-          React.js/Next.js Developer with 2+ years of experience building scalable, high-performance web applications using the MERN stack. Delivered 5+ production-ready projects, improving user engagement by up to 25% through modern UI/UX and responsive design. Expert in clean, maintainable code and agile collaboration. 
+           Flutter Developer with 1+ years of experience crafting fast, beautiful, and reliable mobile applications. Proficient in Dart, Firebase (Auth, Firestore, Realtime DB), and REST API integration, with expertise in state management (Bloc, GetX, Provider). Successfully launched 5+ production apps, improving user engagement and retention through modern UI/UX and performance optimization. 
           </p>
         </div>
       </section>
@@ -179,14 +196,54 @@ export default function About() {
         </div>
       </section>
 
+
+      {/* Education Section */}
+<section className="py-20 relative">
+  <div className="absolute top-1/4 right-1/4 w-64 h-64 bg-purple-400/10 rounded-full blur-3xl animate-pulse-glow" />
+
+  <div className="max-w-4xl mx-auto relative z-10">
+    <h2 className="text-4xl font-bold text-center mb-16 glow-text">
+      <span className="bg-clip-text">
+        Education
+      </span>
+    </h2>
+
+    <div className="space-y-12">
+      {education.map((edu, index) => (
+        <div
+          key={index}
+          className="glass-morphism p-8 rounded-xl hover:glow-purple transition-all duration-300 relative"
+        >
+          <div className="absolute -left-4 top-8 w-8 h-8 gradient-purple rounded-full glow-purple" />
+          <div className="flex flex-col md:flex-row md:items-center justify-between mb-4">
+            <div>
+              <h3 className="text-2xl font-bold text-white mb-2">
+                {edu.degree}
+              </h3>
+              <h4 className="text-xl text-purple-400 mb-2">
+                {edu.institution}
+              </h4>
+            </div>
+            <div className="text-gray-400 font-medium">{edu.period}</div>
+          </div>
+          <p className="text-gray-300 leading-relaxed">
+            {edu.details}
+          </p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+
       {/* Stats Section */}
       <section className="py-20">
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { icon: Trophy, number: "2+", label: "Years Experience" },
-              { icon: Code2, number: "12+", label: "Projects Completed" },
-              { icon: Zap, number: "8+", label: "Technologies" },
+              { icon: Trophy, number: "1+", label: "Years Experience" },
+              { icon: Code2, number: "10+", label: "Projects Completed" },
+              { icon: Zap, number: "5+", label: "Technologies" },
               { icon: Smartphone, number: "100%", label: "Mobile Responsive" },
             ].map((stat, index) => (
               <div

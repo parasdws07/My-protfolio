@@ -4,16 +4,33 @@ import { useState, useEffect } from "react";
 import { Code2, Palette, Database, Smartphone, Zap, Trophy } from "lucide-react";
 
 const skills = [
-  { name: "JavaScript ES6+", level: 95, category: "frontend", icon: Code2 },
-  { name: "React.js", level: 92, category: "frontend", icon: Code2 },
-  { name: "Next.js", level: 88, category: "frontend", icon: Code2 },
-  { name: "TypeScript", level: 85, category: "frontend", icon: Code2 },
-  { name: "CSS3/SCSS", level: 95, category: "design", icon: Palette },
-  { name: "Tailwind CSS", level: 92, category: "design", icon: Palette },
-  { name: "Responsive Design", level: 95, category: "design", icon: Smartphone },
-  { name: "Node.js", level: 75, category: "backend", icon: Database },
-  { name: "MongoDB", level: 70, category: "backend", icon: Database },
-  { name: "Git/GitHub", level: 90, category: "tools", icon: Zap },
+  { name: "Dart", level: 95, category: "mobile", icon: Code2 },
+  { name: "Flutter", level: 92, category: "mobile", icon: Code2 },
+  { name: "Firebase (Auth, Firestore, RTDB)", level: 90, category: "backend", icon: Database },
+  { name: "REST API Integration", level: 88, category: "backend", icon: Database },
+  { name: "State Management (Bloc / GetX / Provider)", level: 85, category: "mobile", icon: Code2 },
+  { name: "UI/UX & Responsive Design", level: 93, category: "design", icon: Smartphone },
+  { name: "Animations & Custom Widgets", level: 85, category: "design", icon: Palette },
+  { name: "Git / GitHub / CI-CD", level: 90, category: "tools", icon: Zap },
+  { name: "Cloud Functions", level: 75, category: "backend", icon: Database },
+  { name: "Agile & Team Collaboration", level: 80, category: "tools", icon: Zap },
+];
+
+const education = [
+  {
+    degree: "Master of Computer Applications (MCA)",
+    institution: "Sardar Patel University, Mandi (H.P.), Himachal Pradesh",
+    period: "2022 – 2024",
+    details:
+      "Specialized in mobile app development with a focus on Flutter, Firebase, and cross-platform solutions.",
+  },
+  {
+    degree: "Bachelor of Computer Applications (BCA)",
+    institution: "Himachal Pradesh University, Himachal Pradesh",
+    period: "2018 – 2021",
+    details:
+      "Built strong foundations in programming, data structures, and UI/UX fundamentals.",
+  },
 ];
 
 const experiences = [
@@ -180,6 +197,45 @@ export default function About() {
           </div>
         </div>
       </section>
+      
+      {/* Education Section */}
+<section className="py-20 relative">
+  <div className="absolute top-1/4 right-1/4 w-64 h-64 bg-purple-400/10 rounded-full blur-3xl animate-pulse-glow" />
+
+  <div className="max-w-4xl mx-auto relative z-10">
+    <h2 className="text-4xl font-bold text-center mb-16 glow-text">
+      <span className="gradient-purple bg-clip-text text-transparent">
+        Education
+      </span>
+    </h2>
+
+    <div className="space-y-12">
+      {education.map((edu, index) => (
+        <div
+          key={index}
+          className="glass-morphism p-8 rounded-xl hover:glow-purple transition-all duration-300 relative"
+        >
+          <div className="absolute -left-4 top-8 w-8 h-8 gradient-purple rounded-full glow-purple" />
+          <div className="flex flex-col md:flex-row md:items-center justify-between mb-4">
+            <div>
+              <h3 className="text-2xl font-bold text-white mb-2">
+                {edu.degree}
+              </h3>
+              <h4 className="text-xl text-purple-400 mb-2">
+                {edu.institution}
+              </h4>
+            </div>
+            <div className="text-gray-400 font-medium">{edu.period}</div>
+          </div>
+          <p className="text-gray-300 leading-relaxed mb-6">
+            {edu.details}
+          </p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
 
       {/* Stats Section */}
       <section className="py-20">

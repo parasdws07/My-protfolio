@@ -7,7 +7,7 @@ import { ChevronDown, Github, Linkedin, Mail, Code, Sparkles } from "lucide-reac
 export default function Home() {
   const [typedText, setTypedText] = useState("");
   const [currentIndex, setCurrentIndex] = useState(0);
-  const fullText = "Frontend Developer";
+  const fullText = "Flutter Developer";
 
   useEffect(() => {
     if (currentIndex < fullText.length) {
@@ -107,7 +107,7 @@ export default function Home() {
           
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">
             {[
-              { name: "React", level: "Expert" },
+              { name: "Flutter", level: "Expert" },
               { name: "Next.js", level: "Advanced" },
               { name: "TypeScript", level: "Advanced" },
               { name: "Tailwind", level: "Expert" },

@@ -8,7 +8,7 @@ import { Home, User, Briefcase, Mail, Menu, X  } from "lucide-react";
 const navigationItems = [
   { title: "Home", href: "/" , icon: Home },
   { title: "About", href: "/about", icon: User },
-  { title: "Projects", href: "/projects", icon: Briefcase },
+  
   { title: "Contact", href: "/contact", icon: Mail },
 ];
 

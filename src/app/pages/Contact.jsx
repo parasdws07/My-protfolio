@@ -44,8 +44,8 @@ export default function Contact() {
             Let's <span className="gradient-purple bg-clip-text text-transparent">Connect</span>
           </h1>
           <p className="text-xl md:text-2xl text-gray-300 leading-relaxed max-w-3xl mx-auto">
-            Have a project in mind? Let's discuss how we can bring your ideas to life 
-            with cutting-edge frontend development.
+            Have an app idea in mind?
+Let’s transform it into a beautiful, high-performance Flutter application for iOS, Android, and the web.
           </p>
         </div>
       </section>
@@ -59,13 +59,13 @@ export default function Contact() {
               <h2 className="text-3xl font-bold mb-6 glow-text">Get in Touch</h2>
               <p className="text-gray-300 leading-relaxed mb-8">
                 I'm always open to discussing new opportunities, collaborations, 
-                or just having a chat about the latest web technologies.
+                or just having a chat about the latest app technologies.
               </p>
 
               <div className="space-y-6">
                 {[
-                  { icon: Mail, label: "Email", value: "mehul21dws@gmail.com", href: "mailto:mehul21dws@gmail.com" },
-                  { icon: Phone, label: "Phone", value: "+91 8580609295", href: "tel:+918580609295" },
+                  { icon: Mail, label: "Email", value: "parasdws07@gmail.com", href: "parasdws07@gmail.com" },
+                  { icon: Phone, label: "Phone", value: "+91 8278827272", href: "tel:+918278827272" },
                   { icon: MapPin, label: "Location", value: "Mandi , Himachal Pradesh" ,  href: "#" },
                 ].map((contact, index) => (
                   <a
@@ -88,8 +88,8 @@ export default function Contact() {
               <h3 className="text-xl font-bold mb-6">Follow Me</h3>
               <div className="flex gap-4">
                 {[
-                  { icon: Github, href: "#", label: "GitHub" },
-                  { icon: Linkedin, href: "#", label: "LinkedIn" },
+                  { icon: Github, href: "github.com/parasdws07", label: "GitHub" },
+                  { icon: Linkedin, href: "https://linkedin.com/in/paras-guleria-546378259", label: "LinkedIn" },
                   { icon: Twitter, href: "#", label: "Twitter" }
                 ].map((social, index) => (
                   <a
